@@ -1,9 +1,17 @@
 <!DOCTYPE html>
-<!-- saved from url=(0126)file:///C:/Users/hikoc/Downloads/%E6%BA%9D%E8%BE%BA%E8%BE%B2%E5%A0%B4_%E5%AD%90%E8%B1%9A%E8%88%8E%E6%A3%9A%E5%8D%B8%20(4).html -->
+<!-- saved from url=(0095)file:///C:/Users/h-miz/Downloads/%E5%AD%90%E8%B1%9A%E8%88%8E%E6%A3%9A%E5%8D%B8%E8%A1%A8_36.html -->
 <html lang="ja"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>溝辺農場　子豚舎棚卸表</title>
+  <link rel="manifest" href="mizobe-manifest.json">
+  <meta name="theme-color" content="#3a6ea5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="溝辺子豚棚卸">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Meiryo', 'Yu Gothic', sans-serif; background: #f5f4f0; padding: 1rem; }
@@ -108,6 +116,11 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
   .print-footer { margin-top: 3mm; text-align: right; font-size: 11pt; font-weight: bold; }
   .print-footer .val { display: inline-block; background: #e6f1fb; border: 0.5pt solid #85b7eb; border-radius: 3pt; padding: 2pt 12pt; color: #0c447c; font-size: 12pt; }
 }
+  .bulk-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#e3edf6;border:1px solid #c7d4e2;border-radius:8px;padding:7px 10px;margin:6px 0 8px;font-size:13px}
+  .bulk-row>label{font-weight:700;color:#3a6ea5}
+  .bulk-set{display:inline-flex;align-items:center;gap:6px}
+  .bulk-set input{width:70px;border:1px solid #c7d4e2;border-radius:6px;padding:5px;font-size:14px;text-align:center}
+  .bulk-btn{background:#3a6ea5;color:#fff;border:none;border-radius:6px;padding:6px 11px;font-size:12.5px;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -179,7 +192,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-1">0</div>
+          <div class="side-box" id="auto-sum-1">250</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -190,14 +203,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-1">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-1">—</span>
-    </div>
-    <div class="room-bands" id="bands-1">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-2"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -253,7 +258,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-2">0</div>
+          <div class="side-box" id="auto-sum-2">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -264,14 +269,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-2">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-2">—</span>
-    </div>
-    <div class="room-bands" id="bands-2">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-3"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -327,7 +324,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-3">0</div>
+          <div class="side-box" id="auto-sum-3">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -338,14 +335,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-3">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-3">—</span>
-    </div>
-    <div class="room-bands" id="bands-3">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-4"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -401,7 +390,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-4">0</div>
+          <div class="side-box" id="auto-sum-4">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -412,14 +401,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-4">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-4">—</span>
-    </div>
-    <div class="room-bands" id="bands-4">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-5"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -475,7 +456,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-5">0</div>
+          <div class="side-box" id="auto-sum-5">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -486,14 +467,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-5">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-5">—</span>
-    </div>
-    <div class="room-bands" id="bands-5">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-6"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -549,7 +522,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-6">0</div>
+          <div class="side-box" id="auto-sum-6">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -560,14 +533,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-6">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-6">—</span>
-    </div>
-    <div class="room-bands" id="bands-6">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-7"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -623,7 +588,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-7">0</div>
+          <div class="side-box" id="auto-sum-7">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -634,14 +599,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-7">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-7">—</span>
-    </div>
-    <div class="room-bands" id="bands-7">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-8"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -697,7 +654,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <div class="side-col">
         <div>
           <div class="side-lbl">頭数合計</div>
-          <div class="side-box" id="auto-sum-8">0</div>
+          <div class="side-box" id="auto-sum-8">110</div>
         </div>
         <div>
           <div class="side-lbl">頭数小計</div>
@@ -708,14 +665,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
     <div class="match-row" id="match-row-8">
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-8">—</span>
-    </div>
-    <div class="room-bands" id="bands-8">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
     </div>
   </div></div><div class="sheet" id="sheet-9"><div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
@@ -783,14 +732,6 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
       <span class="match-lbl">照合</span>
       <span class="match-badge match-na" id="match-9">—</span>
     </div>
-    <div class="room-bands" id="bands-9">
-      <span class="rb-lbl">体重区分</span>
-      <span class="rb"><b>10kg</b><i data-b="10">0</i></span>
-      <span class="rb"><b>20kg</b><i data-b="20">0</i></span>
-      <span class="rb"><b>30kg</b><i data-b="30">0</i></span>
-      <span class="rb"><b>40kg</b><i data-b="40">0</i></span>
-      <span class="rb bx" style="display:none"><b>未分類</b><i>0</i></span>
-    </div>
   </div></div></div>
 
 <div class="grand-total-card">
@@ -814,284 +755,7 @@ h1.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip
   <button class="btn btn-danger" onclick="clearAll()">オールクリア</button>
 </div>
 
-<div id="print-area" style="display: none;">
-    <div class="print-header">
-      <h2>溝辺農場　子豚舎棚卸表</h2>
-      <div class="print-date">年　月　日　　記録者　</div>
-    </div>
-    <div class="print-grid"><div class="p-room">
-    <div class="p-room-label">1号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">2号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">3号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">4号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">5号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">6号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">7号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">8号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div><div class="p-room">
-    <div class="p-room-label">9号室</div>
-    <div class="p-inner">
-      <div class="p-rows-col">
-        <div class="p-col-heads">
-          <span></span><span>頭数</span><span>体重</span><span></span>
-          <span></span><span>頭数</span><span>体重</span>
-        </div>
-        <div class="p-row">
-      <div class="p-lbl">⑤</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑥</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">④</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑦</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">③</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑧</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">②</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑨</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div><div class="p-row">
-      <div class="p-lbl">①</div><div class="p-inp"></div><div class="p-inp"></div><div class="p-gap"></div>
-      <div class="p-lbl">⑩</div><div class="p-inp"></div><div class="p-inp"></div>
-    </div>
-      </div>
-      <div class="p-side-col">
-        <div class="p-side-lbl">頭数合計</div>
-        <div class="p-side-val">0</div>
-      </div>
-    </div>
-  </div></div>
-    <div class="print-bands">体重区分別 頭数（全室合計）　10kg: 0　20kg: 0　30kg: 0　40kg: 0</div>
-    <div class="print-footer">総頭数　<span class="val">1020</span></div></div>
+<div id="print-area" style="display:none;"></div>
 
 <script>
 const ROOMS = 9;
@@ -1106,6 +770,18 @@ const KEY_REC  = 'kobuta_rec';
 function roomKey(n, field) { return 'kobuta_r' + n + '_' + field; }
 
 // ── 保存 ──
+function applyBulkRoomM(n, kind){
+  var id=(kind==='head'?'bmh-':'bmw-')+n;
+  var el=document.getElementById(id); if(!el) return;
+  var v=el.value; if(v==='') return;
+  var cont=document.getElementById('rows-'+n); if(!cont) return;
+  var prefs = kind==='head' ? ['lh-','rh-'] : ['lw-','rw-'];
+  cont.querySelectorAll('input.inp').forEach(function(inp){
+    for(var i=0;i<prefs.length;i++){ if(inp.id.indexOf(prefs[i]+n+'-')===0){ inp.value=v; break; } }
+  });
+  if(typeof calcSum==='function') calcSum(n);
+  if(typeof saveAll==='function') saveAll();
+}
 function saveAll() {
   localStorage.setItem(KEY_DATE, JSON.stringify({
     y: document.getElementById('g-year').value,
@@ -1207,6 +883,7 @@ function buildSheet(n) {
   div.innerHTML = `<div class="form-card">
     <div class="title-row">溝辺農場　子豚舎棚卸表</div>
     <div class="room-label">${n}号室</div>
+    <div class="bulk-row"><label>一律入力</label><span class="bulk-set">頭数 <input type="number" inputmode="numeric" min="0" id="bmh-${n}" placeholder="頭"><button class="bulk-btn" onclick="applyBulkRoomM(${n},'head')">この号室に一括</button></span><span class="bulk-set">体重 <input type="number" inputmode="decimal" min="0" step="0.1" id="bmw-${n}" placeholder="kg"><button class="bulk-btn" onclick="applyBulkRoomM(${n},'weight')">この号室に一括</button></span></div>
     <div class="rows-with-side">
       <div class="rows-col">
         <div class="col-heads">
@@ -1430,4 +1107,38 @@ refreshBands();
 </script>
 
 
+<style>
+#pwaOff{position:fixed;left:10px;bottom:10px;z-index:9999;background:#8a5a00;color:#fff;font:600 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;padding:7px 11px;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:none}
+#pwaOff.show{display:block}
+#pwaUpd{position:fixed;left:10px;right:10px;bottom:10px;z-index:10000;max-width:520px;margin:0 auto;background:#23241f;color:#fff;font:500 13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;padding:10px 12px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.3);display:none;align-items:center;justify-content:space-between;gap:10px}
+#pwaUpd.show{display:flex}
+#pwaUpd .btns{white-space:nowrap}
+#pwaUpd button{background:#3a6ea5;color:#fff;border:none;border-radius:8px;padding:8px 14px;font:700 13px/1 sans-serif;cursor:pointer}
+#pwaUpd button.x{background:transparent;color:#bbb;padding:8px 6px}
+@media print{#pwaOff,#pwaUpd{display:none !important}}
+</style>
+<div id="pwaOff">● オフライン（入力・保存はできます）</div>
+<div id="pwaUpd"><span>新しいバージョンがあります。</span><span class="btns"><button onclick="pwaReload()">更新</button><button class="x" onclick="document.getElementById('pwaUpd').classList.remove('show')">×</button></span></div>
+<script>
+(function(){
+  var swReg=null, refreshing=false, userTriggered=false;
+  function offUI(){var o=document.getElementById('pwaOff');if(o)o.classList.toggle('show',!navigator.onLine);}
+  window.addEventListener('online',offUI);window.addEventListener('offline',offUI);offUI();
+  function showUpd(){var b=document.getElementById('pwaUpd');if(b)b.classList.add('show');}
+  window.pwaReload=function(){var b=document.getElementById('pwaUpd');if(b)b.classList.remove('show');userTriggered=true;if(swReg&&swReg.waiting){swReg.waiting.postMessage('SKIP_WAITING');}else{location.reload();}};
+  if('serviceWorker' in navigator){
+    navigator.serviceWorker.addEventListener('controllerchange',function(){if(!userTriggered||refreshing)return;refreshing=true;location.reload();});
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('mizobe-service-worker.js').then(function(reg){
+        swReg=reg;
+        if(reg.waiting && navigator.serviceWorker.controller) showUpd();
+        reg.addEventListener('updatefound',function(){
+          var nw=reg.installing; if(!nw) return;
+          nw.addEventListener('statechange',function(){ if(nw.state==='installed' && navigator.serviceWorker.controller) showUpd(); });
+        });
+      }).catch(function(){});
+    });
+  }
+})();
+</script>
 </body></html>

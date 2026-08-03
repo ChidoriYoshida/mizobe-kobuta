@@ -4,6 +4,14 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
 <title>溝辺農場　肉豚舎棚卸表</title>
+  <link rel="manifest" href="mizobe-manifest.json">
+  <meta name="theme-color" content="#3a6ea5">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="溝辺肉豚棚卸">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif; background: #f5f5f0; color: #1a1a1a; }
@@ -635,42 +643,47 @@ function buildBulkInputAreas() {
         const nameSpan = document.createElement('span');
         nameSpan.className = 'lot-name';
         nameSpan.textContent = lot.id;
-
-        const lbl = document.createElement('label');
-        lbl.textContent = '体重';
-
-        const inp = document.createElement('input');
-        inp.type = 'number';
-        inp.inputMode = 'decimal';
-        inp.placeholder = '—';
-        inp.min = '0';
-        inp.step = '0.1';
-        inp.id = `bulk-inp-${b.id}-${side}-${lot.id}`;
-
-        const btn = document.createElement('button');
-        btn.className = 'bulk-apply-btn';
-        btn.textContent = '一括入力';
-        btn.addEventListener('click', () => {
-          const val = inp.value;
-          if (val === '') return;
-          pens.forEach((pen, i) => {
-            if (pen.pen >= lot.penFrom && pen.pen <= lot.penTo) {
-              data[b.id][side][i].r1weight = val;
-              data[b.id][side][i].r2weight = val;
-              if (inputRefs[b.id] && inputRefs[b.id][side]) {
-                inputRefs[b.id][side].r1weight[i].value = val;
-                inputRefs[b.id][side].r2weight[i].value = val;
-              }
-            }
-          });
-          updateTotals();
-          autoSave();
-        });
-
         row.appendChild(nameSpan);
-        row.appendChild(lbl);
-        row.appendChild(inp);
-        row.appendChild(btn);
+
+        const addField = (labelText, fields, isCount) => {
+          const lbl = document.createElement('label');
+          lbl.textContent = labelText;
+
+          const inp = document.createElement('input');
+          inp.type = 'number';
+          inp.inputMode = isCount ? 'numeric' : 'decimal';
+          inp.placeholder = '—';
+          inp.min = '0';
+          if (!isCount) inp.step = '0.1';
+          inp.id = `bulk-inp-${b.id}-${side}-${lot.id}-${isCount ? 'h' : 'w'}`;
+
+          const btn = document.createElement('button');
+          btn.className = 'bulk-apply-btn';
+          btn.textContent = '一括入力';
+          btn.addEventListener('click', () => {
+            const val = inp.value;
+            if (val === '') return;
+            pens.forEach((pen, i) => {
+              if (pen.pen >= lot.penFrom && pen.pen <= lot.penTo) {
+                fields.forEach(fld => {
+                  data[b.id][side][i][fld] = val;
+                  if (inputRefs[b.id] && inputRefs[b.id][side] && inputRefs[b.id][side][fld]) {
+                    inputRefs[b.id][side][fld][i].value = val;
+                  }
+                });
+              }
+            });
+            updateTotals();
+            autoSave();
+          });
+
+          row.appendChild(lbl);
+          row.appendChild(inp);
+          row.appendChild(btn);
+        };
+
+        addField('頭数', ['r1count', 'r2count'], true);
+        addField('体重', ['r1weight', 'r2weight'], false);
         area.appendChild(row);
       });
     });
@@ -969,4 +982,38 @@ updateTotals();
 </script>
 
 
+<style>
+#pwaOff{position:fixed;left:10px;bottom:10px;z-index:9999;background:#8a5a00;color:#fff;font:600 12px/1 -apple-system,BlinkMacSystemFont,sans-serif;padding:7px 11px;border-radius:16px;box-shadow:0 2px 8px rgba(0,0,0,.25);display:none}
+#pwaOff.show{display:block}
+#pwaUpd{position:fixed;left:10px;right:10px;bottom:10px;z-index:10000;max-width:520px;margin:0 auto;background:#23241f;color:#fff;font:500 13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;padding:10px 12px;border-radius:12px;box-shadow:0 3px 12px rgba(0,0,0,.3);display:none;align-items:center;justify-content:space-between;gap:10px}
+#pwaUpd.show{display:flex}
+#pwaUpd .btns{white-space:nowrap}
+#pwaUpd button{background:#3a6ea5;color:#fff;border:none;border-radius:8px;padding:8px 14px;font:700 13px/1 sans-serif;cursor:pointer}
+#pwaUpd button.x{background:transparent;color:#bbb;padding:8px 6px}
+@media print{#pwaOff,#pwaUpd{display:none !important}}
+</style>
+<div id="pwaOff">● オフライン（入力・保存はできます）</div>
+<div id="pwaUpd"><span>新しいバージョンがあります。</span><span class="btns"><button onclick="pwaReload()">更新</button><button class="x" onclick="document.getElementById('pwaUpd').classList.remove('show')">×</button></span></div>
+<script>
+(function(){
+  var swReg=null, refreshing=false, userTriggered=false;
+  function offUI(){var o=document.getElementById('pwaOff');if(o)o.classList.toggle('show',!navigator.onLine);}
+  window.addEventListener('online',offUI);window.addEventListener('offline',offUI);offUI();
+  function showUpd(){var b=document.getElementById('pwaUpd');if(b)b.classList.add('show');}
+  window.pwaReload=function(){var b=document.getElementById('pwaUpd');if(b)b.classList.remove('show');userTriggered=true;if(swReg&&swReg.waiting){swReg.waiting.postMessage('SKIP_WAITING');}else{location.reload();}};
+  if('serviceWorker' in navigator){
+    navigator.serviceWorker.addEventListener('controllerchange',function(){if(!userTriggered||refreshing)return;refreshing=true;location.reload();});
+    window.addEventListener('load',function(){
+      navigator.serviceWorker.register('mizobe-service-worker.js').then(function(reg){
+        swReg=reg;
+        if(reg.waiting && navigator.serviceWorker.controller) showUpd();
+        reg.addEventListener('updatefound',function(){
+          var nw=reg.installing; if(!nw) return;
+          nw.addEventListener('statechange',function(){ if(nw.state==='installed' && navigator.serviceWorker.controller) showUpd(); });
+        });
+      }).catch(function(){});
+    });
+  }
+})();
+</script>
 </body></html>

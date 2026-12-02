@@ -1056,9 +1056,17 @@ function printAll() {
     <div class="print-grid">${grid}</div>
     <div class="print-bands">体重区分別 頭数（全室合計）　${gbline}</div>
     <div class="print-footer">総頭数　<span class="val">${grand}</span></div>`;
-  document.getElementById('print-area').style.display = 'block';
-  window.print();
-  document.getElementById('print-area').style.display = 'none';
+  firePrint();
+}
+
+// タブレットでも確実に印刷するための共通処理
+// （window.print()直後にdisplay:noneで内容を消すと、iOS等では印刷が空白になるため、
+//   内容は消さず@media printで表示を切り替え、描画を待ってから印刷を呼ぶ）
+function firePrint(){
+  setTimeout(function(){
+    try { window.print(); }
+    catch(e){ alert('印刷を開始できませんでした。ブラウザのメニュー（共有→プリント等）から印刷してください。'); }
+  }, 120);
 }
 
 function printCurrent() {
@@ -1075,9 +1083,7 @@ function printCurrent() {
     </div>
     <div class="print-grid">${buildPrintRoom(n, d)}</div>
     <div class="print-footer">総頭数　<span class="val">${d.autoSum}</span></div>`;
-  document.getElementById('print-area').style.display = 'block';
-  window.print();
-  document.getElementById('print-area').style.display = 'none';
+  firePrint();
 }
 
 function switchTab(n) {
@@ -1103,6 +1109,24 @@ for (let i = 1; i <= ROOMS; i++) {
 }
 loadAll();
 sheetsEl.addEventListener('input', refreshBands);
+
+// ── Enterキーで次の入力欄へ（頭数→体重→次の房…／号室末で次号室へ。Shift+Enterで逆戻り）──
+document.addEventListener('keydown', function(e){
+  if (e.key !== 'Enter' && e.keyCode !== 13) return;
+  var t = e.target;
+  if (!t || !t.classList || !t.classList.contains('inp')) return;
+  e.preventDefault();
+  var all = Array.prototype.slice.call(document.querySelectorAll('#sheets .inp'));
+  var idx = all.indexOf(t);
+  if (idx < 0) return;
+  var dir = e.shiftKey ? -1 : 1;
+  var next = all[idx + dir];
+  if (!next) return;
+  var m = next.id.match(/-(\d+)-\d+$/);
+  if (m) { var rn = parseInt(m[1]); if (rn !== currentRoom) switchTab(rn); }
+  next.focus();
+  try { next.select(); } catch(_) {}
+});
 refreshBands();
 </script>
 
